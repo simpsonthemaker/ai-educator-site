@@ -314,21 +314,48 @@
   @media (max-width:760px){.sc-h1{font-size:clamp(40px,13vw,64px);}.sc-h1 .ln{white-space:normal;}}
   .sc-hero-main{padding-bottom:36px;}
   .sc-h1 .inl-img{margin-left:0.14em;}
+
+  /* services + footer */
+  .sc-services{padding:24px 0 96px;}
+  .sc-svc{display:grid;grid-template-columns:1fr;position:relative;padding:28px 0;border-top:1px solid var(--line);}
+  .sc-svc .n{font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--accent);}
+  .sc-svc h2{font-size:clamp(56px,11vw,168px);font-weight:800;letter-spacing:-0.05em;line-height:.95;color:var(--text);margin:6px 0 10px;text-align:left;}
+  .sc-svc h2.blue{color:var(--accent);}
+  .sc-svc p{max-width:520px;color:var(--text-dim);font-size:17px;line-height:1.5;}
+  .sc-footer{padding:72px 24px 24px;border-top:1px solid var(--line);background:var(--bg);}
+  .sc-foot-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-bottom:96px;}
+  .sc-foot-cta h2{font-size:clamp(40px,6vw,84px);font-weight:800;letter-spacing:-0.045em;line-height:.98;max-width:9.5em;margin-bottom:24px;text-align:left;}
+  .sc-foot-btn{display:inline-block;margin-bottom:36px;}
+  .sc-prefer{font-size:14px;color:var(--text-mute);}
+  .sc-mail{font-size:20px;font-weight:600;color:var(--text);}
+  .sc-foot-cols{display:flex;gap:64px;flex-wrap:wrap;}
+  .sc-foot-cols>div{display:flex;flex-direction:column;gap:8px;font-size:18px;min-width:130px;}
+  .sc-foot-cols a{color:var(--text);}
+  .sc-foot-cols a:hover{color:var(--accent);}
+  .sc-lab{align-self:flex-start;font-family:ui-monospace,Menlo,monospace;font-size:11px;text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--text);border-radius:999px;padding:3px 10px;margin-bottom:12px;}
+  .sc-clock{margin-bottom:8px;}
+  .sc-time{font-size:13px;color:var(--text-dim);}
+  .sc-mark{display:flex;align-items:center;gap:2vw;}
+  .sc-mark img{width:20vw;height:20vw;border-radius:2.2vw;flex:none;}
+  .sc-word{display:flex;flex-direction:column;font-weight:800;letter-spacing:-0.055em;line-height:.88;font-size:13.6vw;color:var(--text);}
+  .sc-foot-base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:20px;font-size:13px;color:var(--text-mute);}
+  .sc-foot-base a{color:var(--text);}
+  .sc-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  @media (max-width:760px){.sc-grid{grid-template-columns:1fr;}.sc-foot-top{margin-bottom:48px;}}
+  @media (min-width:901px){.sc-foot-top{flex-wrap:nowrap;}.sc-foot-cols{flex-wrap:nowrap;}}
+  .sc-foot-base{margin-top:48px;}
 </style>
 </head>
-<body>
+<body id="top">
 
 <header>
   <nav>
     <a class="logo" href="/" aria-label="Sidney's Catalogue, home"><img class="mark" src="sc-logo-128.png" width="34" height="34" alt="">Sidney's Catalogue</a>
     <div class="navlinks">
       <a href="#work">Work</a>
-      <a href="#how">How it works</a>
-      <a href="#pricing">Core package</a>
-      <a href="#faq">FAQ</a>
-      <a href="#about">About</a>
+      <a href="#services">Services</a>
     </div>
-    <a class="btn btn-primary" href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Book a Call</a>
+    <a class="btn btn-primary" href="#footer">Start a project</a>
   </nav>
 </header>
 
@@ -342,8 +369,8 @@
     </h1>
   </div>
   <div class="sc-hero-foot">
-    <p class="sc-sub">Long-form editing for creators who teach and sell.<br><b>Weekly series and channel launches, edited start to finish.</b></p>
-    <div class="sc-ticker" aria-label="Creators I edit for"><div class="sc-track"><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><span>Kedeisha Bryan</span><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><span>Kedeisha Bryan</span><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><span>Kedeisha Bryan</span><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><span>Kedeisha Bryan</span><i class="dot"></i></div></div>
+    <p class="sc-sub">Long-form editing for creators who teach and sell.<br><b>Weekly series and podcasts, edited start to finish.</b></p>
+    <div class="sc-ticker" aria-label="Creators I edit for"><div class="sc-track"><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><a href="https://www.youtube.com/@kedeishabryan" target="_blank" rel="noopener">Kedeisha Bryan</a><i class="dot"></i><a href="https://www.youtube.com/@shawnbuildsai" target="_blank" rel="noopener">Shawn Builds AI</a><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><a href="https://www.youtube.com/@kedeishabryan" target="_blank" rel="noopener">Kedeisha Bryan</a><i class="dot"></i><a href="https://www.youtube.com/@shawnbuildsai" target="_blank" rel="noopener">Shawn Builds AI</a><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><a href="https://www.youtube.com/@kedeishabryan" target="_blank" rel="noopener">Kedeisha Bryan</a><i class="dot"></i><a href="https://www.youtube.com/@shawnbuildsai" target="_blank" rel="noopener">Shawn Builds AI</a><i class="dot"></i></div></div>
   </div>
 </section>
 
@@ -354,154 +381,42 @@
       <a class="sc-card" href="https://youtu.be/Fhb2gpw0oXA" target="_blank" rel="noopener"><span class="sc-imgwrap"><img src="work-Fhb2gpw0oXA.jpg" width="1280" height="720" alt="Why Data, ML and AI Projects Are Completely Useless"></span><div class="sc-card-meta"><b>Why Data, ML and AI Projects Are Completely Useless</b><em>Egor Howell</em></div></a>
       <a class="sc-card" href="https://youtu.be/cqDQV5g7zHo" target="_blank" rel="noopener"><span class="sc-imgwrap"><img src="work-cqDQV5g7zHo.jpg" width="1280" height="720" alt="Don't Waste 2027 on the Wrong Career (ML vs AI Engineer)"></span><div class="sc-card-meta"><b>Don't Waste 2027 on the Wrong Career (ML vs AI Engineer)</b><em>Zen van Riel</em></div></a>
       <a class="sc-card" href="https://youtu.be/AsfeB3B26no" target="_blank" rel="noopener"><span class="sc-imgwrap"><img src="work-AsfeB3B26no.jpg" width="1280" height="720" alt="The Most Overpowered Role In Tech Right Now (Member of Technical Staff)"></span><div class="sc-card-meta"><b>The Most Overpowered Role In Tech Right Now (Member of Technical Staff)</b><em>Zen van Riel</em></div></a>
+      <a class="sc-card" href="https://youtu.be/bsHGBQTJju4" target="_blank" rel="noopener"><span class="sc-imgwrap"><img src="work-bsHGBQTJju4.jpg" width="1280" height="720" alt="5 High Paying Gemini AI Jobs BEGGING For Workers Right Now (No Experience)"></span><div class="sc-card-meta"><b>5 High Paying Gemini AI Jobs BEGGING For Workers Right Now (No Experience)</b><em>Shawn Builds AI</em></div></a>
     </div>
   </div>
 </section>
 
-<section id="how" class="section-soft">
+<section id="services" class="sc-services">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow-pill" style="margin:0 auto 20px;"><span class="ico">01</span>How it works</div>
-      <h2>From a draft and a recording to a video people can follow.</h2>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <span class="num">1</span>
-        <h3>You record</h3>
-        <p>Talking head, screen share, or both. Send the recording with your outline, script or blog draft.</p>
-      </div>
-      <div class="step">
-        <span class="num">2</span>
-        <h3>I structure</h3>
-        <p>I find the spine of your argument and build the order around it, so each section earns the next. Nothing gets cut that changes your meaning.</p>
-      </div>
-      <div class="step">
-        <span class="num">3</span>
-        <h3>I visualise</h3>
-        <p>Diagrams, architectures and frameworks become animated graphics in your brand, timed to the moment you say them. Built as a system, so every week matches.</p>
-      </div>
-      <div class="step">
-        <span class="num">4</span>
-        <h3>You compound</h3>
-        <p>Retention holds, the platform pushes it, and your course, cohort or community grows with it.</p>
-      </div>
-    </div>
+    <div class="sc-work-head"><span>Services</span></div>
+    <div class="sc-svc"><span class="n">(01)</span><h2 class="blue">Weekly series</h2><p>One ongoing show, edited the same way every week, so your audience always knows what they are getting.</p></div>
+    <div class="sc-svc"><span class="n">(02)</span><h2>Podcasts</h2><p>Long conversations cut into episodes people finish, with the graphics and structure that keep them watching.</p></div>
   </div>
 </section>
 
-<section id="pricing" class="section-white">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">What you get</div>
-      <h2>Core package</h2>
+<footer class="sc-footer" id="footer">
+  <div class="sc-foot-top">
+    <div class="sc-foot-cta">
+      <h2>Create content people want to watch</h2>
+      <a class="btn btn-primary sc-foot-btn" href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Start a project</a>
+      <p class="sc-prefer">Prefer email instead?</p>
+      <a class="sc-mail" href="mailto:info@sidneyscatalogue.com">info@sidneyscatalogue.com</a>
     </div>
-    <div class="price-cols">
-      <div class="price-block">
-        <div class="plan-name">Core package</div>
-        <h3>4-video retainer</h3>
-        <div class="price-sub" style="margin-top:-10px;">Long-form edits on your posting cycle, priced monthly.</div>
-        <ul class="feature-list">
-          <li><span class="check">✓</span>4 structure-first long-form edits per month</li>
-          <li><span class="check">✓</span>Animated explainer graphics for technical concepts</li>
-          <li><span class="check">✓</span>Screen-share and code walkthroughs kept readable</li>
-          <li><span class="check">✓</span>Edits designed by David, month to month</li>
-        </ul>
-        <a class="btn btn-accent" href="https://calendly.com/sidneyscatalogue/group" style="width:100%;text-align:center;" target="_blank" rel="noopener">Book a Call</a>
-      </div>
-      <div class="price-block">
-        <div class="plan-name">Every retainer includes</div>
-        <h3>Channel Blueprint</h3>
-        <div class="price-sub" style="margin-top:-10px;">Your foundation, built once and applied to every edit.</div>
-        <ul class="feature-list">
-          <li><span class="check">✓</span>Visual identity: colors, logo, intro, outro, lower thirds</li>
-          <li><span class="check">✓</span>A graphics template every explainer is built from</li>
-          <li><span class="check">✓</span>Sound profile: voice cleanup and YouTube loudness</li>
-          <li><span class="check">✓</span>Quarterly strategy review and AI workflow audit</li>
-        </ul>
-        <a class="btn btn-accent" href="#faq" style="width:100%;text-align:center;">Still have questions?</a>
+    <div class="sc-foot-cols">
+      <div><span class="sc-lab">Navigation</span><a href="#work">Work</a><a href="#services">Services</a><a href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Work with me</a></div>
+      <div><span class="sc-lab">Socials</span><a href="https://www.linkedin.com/in/davidstephensimpson" target="_blank" rel="noopener">LinkedIn</a></div>
+      <div><span class="sc-lab">Headquarters</span>
+        <svg class="sc-clock" viewBox="0 0 100 100" width="72" height="72" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ECEBE6"/><line id="ck-h" x1="50" y1="50" x2="50" y2="26" stroke="#1A1A18" stroke-width="3.5" stroke-linecap="round"/><line id="ck-m" x1="50" y1="50" x2="50" y2="14" stroke="#1A1A18" stroke-width="2.5" stroke-linecap="round"/><circle cx="50" cy="50" r="3.5" fill="#4A7FB8"/></svg>
+        <strong>Calgary, Canada</strong><span id="ck-t" class="sc-time"></span>
       </div>
     </div>
   </div>
-</section>
-
-<div class="photo-panel-full">
-  <section class="photo-panel-section">
-    <div class="wrap">
-      <div class="eyebrow">The approach</div>
-      <blockquote>“I don’t edit for polish. I edit to move the needle on your business.”</blockquote>
-      <div class="quote-by">David Simpson · Sidney's Catalogue</div>
-    </div>
-  </section>
-</div>
-
-<section id="faq" class="section-white">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Frequently asked</div>
-      <h2>Questions people ask before booking</h2>
-    </div>
-    <div class="faq-list" style="max-width:760px;margin:0 auto;">
-      <details class="faq-item">
-        <summary class="faq-q">Who is this for?</summary>
-        <div class="faq-a">Creators teaching AI engineering, machine learning, data science or data careers on YouTube, who also run a business alongside the channel: a course, a cohort, a paid community, coaching or consulting. You're already publishing or ready to start, and you're in it for the long game, not a single viral hit.</div>
-      </details>
-      <details class="faq-item">
-        <summary class="faq-q">Do you understand the technical content?</summary>
-        <div class="faq-a">Well enough to edit it without breaking it. I build AI workflows myself and teach professionals how to use Claude, so I follow what you're explaining and won't cut the sentence that carries the point. You review every edit, and anything I'm unsure about gets flagged, not guessed.</div>
-      </details>
-      <details class="faq-item">
-        <summary class="faq-q">What do I need to send you?</summary>
-        <div class="faq-a">Raw footage and any screen recordings, plus whatever you wrote first: an outline, a script or a blog post. That draft is where the graphics come from. Upload to a shared drive and I handle structure, pacing, and delivery from there.</div>
-      </details>
-      <details class="faq-item">
-        <summary class="faq-q">How does the trial edit work?</summary>
-        <div class="faq-a">Every collaboration starts with a single trial edit. You see exactly how I structure, cut, and pace before committing to anything ongoing. If it works, we continue. If not, you still walk away with a finished video.</div>
-      </details>
-      <details class="faq-item">
-        <summary class="faq-q">How do revisions work?</summary>
-        <div class="faq-a">I use Frame.io for all reviews. Timestamped, centralized, no long email threads. One round of revisions is included before you post.</div>
-      </details>
-      <details class="faq-item">
-        <summary class="faq-q">Can you match my existing brand style?</summary>
-        <div class="faq-a">Yes. The Channel Blueprint locks in your visual identity before I cut anything. Every edit after that applies it consistently, so you don't have to brief me every time.</div>
-      </details>
-      <details class="faq-item">
-        <summary class="faq-q">How does billing work?</summary>
-        <div class="faq-a">Monthly subscription, billed at the start of each month. Cancel anytime with one month's notice.</div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="section-soft">
-  <div class="wrap">
-    <div class="about">
-      <div class="eyebrow-pill" style="margin:0 auto 20px;"><span class="ico">DS</span>About</div>
-      <div class="about-name">David Simpson</div>
-      <h2>The background behind the editing.</h2>
-      <p>Most editors come from post-production. My background is different, and I think it shows in the work. I have a Master's in Film Directing from the University of Edinburgh, spent fourteen years teaching film and communication at universities in Kyoto and Osaka, Japan, and worked in VFX production at DNEG on Blade Runner 2049.</p>
-      <p>Teaching shaped how I think about structure. Film shaped how I think about audience attention. These days I also build AI workflows and teach professionals to use Claude, so I come to your material understanding what it's for. Based in Calgary, Alberta, working with creators in the UK, the Netherlands and the US.</p>
-      <div class="note">Sidney's Catalogue is a Philip K. Dick reference. That's intentional.</div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="section-white">
-  <div class="wrap">
-    <div class="contact-panel">
-      <div class="eyebrow">Contact</div>
-      <h2>Ready to see how this works?</h2>
-      <p>The easiest next step is a short conversation about your channel, your offer, and what you're trying to build.</p>
-      <a class="contact-email" href="mailto:info@sidneyscatalogue.com">info@sidneyscatalogue.com</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="copyright">© 2026 Sidney's Catalogue Group. All rights reserved.</div>
-  </div>
+  <div class="sc-mark"><img src="sc-logo-512.png" alt="Sidney's Catalogue" width="512" height="512"><div class="sc-word"><span>Sidney's</span><span>Catalogue</span></div></div>
+  <div class="sc-foot-base"><span>© 2026 Sidney's Catalogue Group. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
 </footer>
+<script>
+(function(){var tz="America/Edmonton";function tick(){var d=new Date();var p=new Intl.DateTimeFormat("en-CA",{timeZone:tz,hour:"numeric",minute:"numeric",second:"numeric",hour12:false}).formatToParts(d);var g=function(k){return +p.find(function(x){return x.type===k}).value%(k==="hour"?24:60)};var h=g("hour")%12,m=g("minute"),s=g("second");document.getElementById("ck-h").setAttribute("transform","rotate("+((h+m/60)*30)+" 50 50)");document.getElementById("ck-m").setAttribute("transform","rotate("+(m*6)+" 50 50)");document.getElementById("ck-t").textContent=new Intl.DateTimeFormat("en-CA",{timeZone:tz,hour:"2-digit",minute:"2-digit",weekday:"long",month:"short",day:"numeric",timeZoneName:"short"}).format(d)}tick();setInterval(tick,15000)})();
+</script>
 
 </body>
 </html>
