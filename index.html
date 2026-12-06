@@ -344,6 +344,17 @@
   @media (max-width:760px){.sc-grid{grid-template-columns:1fr;}.sc-foot-top{margin-bottom:48px;}}
   @media (min-width:901px){.sc-foot-top{flex-wrap:nowrap;}.sc-foot-cols{flex-wrap:nowrap;}}
   .sc-foot-base{margin-top:48px;}
+  .sc-about{padding:24px 0 96px;}
+  .sc-about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start;border-top:1px solid var(--line);padding-top:28px;}
+  .sc-about-grid h2{font-size:clamp(48px,8vw,120px);font-weight:800;letter-spacing:-0.05em;line-height:.95;text-align:left;margin:0;}
+  .sc-about-body p{font-size:clamp(18px,1.8vw,24px);line-height:1.5;color:var(--text);margin-bottom:18px;max-width:560px;}
+  .sc-about-body i{font-style:italic;}
+  @media (max-width:760px){.sc-about-grid{grid-template-columns:1fr;gap:20px;}}
+  .sc-mark{align-items:flex-start;}
+  .sc-mark img{width:1.62em;height:1.62em;border-radius:.16em;margin-top:.14em;}
+  .sc-mark{font-size:13.6vw;gap:.14em;}
+  .sc-word{font-size:1em;}
+.sc-mark img{width:1.7em;height:1.7em;margin-top:.1em;}
 </style>
 </head>
 <body id="top">
@@ -354,6 +365,7 @@
     <div class="navlinks">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
+      <a href="#about">About</a>
     </div>
     <a class="btn btn-primary" href="#footer">Start a project</a>
   </nav>
@@ -394,6 +406,19 @@
   </div>
 </section>
 
+<section id="about" class="sc-about">
+  <div class="wrap">
+    <div class="sc-work-head"><span>About</span></div>
+    <div class="sc-about-grid">
+      <h2>David Simpson</h2>
+      <div class="sc-about-body">
+        <p>David Simpson is a director who studied Film Directing at Edinburgh College of Art in Scotland.</p>
+        <p>He worked in visual effects production on <i>Blade Runner 2049</i> and <i>Maleficent: Mistress of Evil</i>, and taught film at university level in Japan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer class="sc-footer" id="footer">
   <div class="sc-foot-top">
     <div class="sc-foot-cta">
@@ -403,7 +428,7 @@
       <a class="sc-mail" href="mailto:info@sidneyscatalogue.com">info@sidneyscatalogue.com</a>
     </div>
     <div class="sc-foot-cols">
-      <div><span class="sc-lab">Navigation</span><a href="#work">Work</a><a href="#services">Services</a><a href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Work with me</a></div>
+      <div><span class="sc-lab">Navigation</span><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Work with me</a></div>
       <div><span class="sc-lab">Socials</span><a href="https://www.linkedin.com/in/davidstephensimpson" target="_blank" rel="noopener">LinkedIn</a></div>
       <div><span class="sc-lab">Headquarters</span>
         <svg class="sc-clock" viewBox="0 0 100 100" width="72" height="72" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ECEBE6"/><line id="ck-h" x1="50" y1="50" x2="50" y2="26" stroke="#1A1A18" stroke-width="3.5" stroke-linecap="round"/><line id="ck-m" x1="50" y1="50" x2="50" y2="14" stroke="#1A1A18" stroke-width="2.5" stroke-linecap="round"/><circle cx="50" cy="50" r="3.5" fill="#4A7FB8"/></svg>
