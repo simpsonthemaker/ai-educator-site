@@ -26,8 +26,8 @@
     --text:#1A1A18;
     --text-dim:#5A5A55;
     --text-mute:#8A8A82;
-    --accent:#4A7FB8;
-    --accent-dark:#2E5788;
+    --accent:#1A1A18;
+    --accent-dark:#1A1A18;
     --accent-light:#E7EDF6;
     --accent-text-on-dark:#A9C3E3;
     --cream:#FFFFFF;
@@ -52,11 +52,13 @@
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
-  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1120px;margin:0 auto;}
-  .logo{font-size:16px;font-weight:700;letter-spacing:-0.01em;display:flex;align-items:center;gap:8px;}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:none;margin:0 auto;}
+  .logo{font-size:19px;font-weight:800;letter-spacing:-0.01em;display:flex;align-items:center;gap:8px;}
   .logo .mark{width:34px;height:34px;border-radius:8px;display:block;}
-  .navlinks{display:flex;gap:30px;align-items:center;font-size:14px;color:var(--text-dim);}
-  .navlinks a:hover{color:var(--text);}
+  .navlinks{display:flex;gap:30px;align-items:center;font-size:17px;font-weight:600;letter-spacing:-0.01em;color:var(--text);}
+  .navlinks a:hover{color:var(--accent-dark);}
+  @media (max-width:760px){.logo{font-size:16px;}}
+  @media (min-width:761px){nav{position:relative;}.navlinks{position:absolute;left:50%;transform:translateX(-50%);}}
   .btn{
     display:inline-block;padding:11px 22px;border-radius:100px;
     font-size:14px;font-weight:600;white-space:nowrap;border:1px solid transparent;
@@ -265,6 +267,9 @@
   .sc-tags i{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--text);border-radius:999px;padding:4px 12px;line-height:1.2;letter-spacing:.06em;}
   .sc-sub{font-size:18px;line-height:1.5;color:var(--text-dim);margin:0 auto 28px;max-width:560px;}
   .sc-sub b{color:var(--accent-dark);font-weight:600;}
+  .sc-views{font-size:clamp(22px,3vw,36px);line-height:1.25;font-weight:600;letter-spacing:-0.02em;color:var(--text);margin:0 auto 28px;padding:0 20px;}
+  .sc-views strong{font-weight:800;color:#000;background:#d8f04a;padding:0 .18em;border-radius:6px;}
+  .navlinks a:hover,.sc-track a:hover,.sc-foot-cols a:hover{text-decoration:underline;text-decoration-color:#d8f04a;text-decoration-thickness:3px;text-underline-offset:5px;}
   .sc-hero .hero-ctas{margin-bottom:36px;}
   .sc-trust{display:flex;gap:28px;justify-content:center;align-items:center;flex-wrap:wrap;font-size:15px;color:var(--text-mute);}
   .sc-trust span{text-transform:uppercase;letter-spacing:.1em;font-size:12px;}
@@ -304,6 +309,17 @@
   .sc-track .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;}
   @keyframes sc-scroll{to{transform:translateX(-25%);}}
   @media (prefers-reduced-motion:reduce){.sc-track{animation:none;}}
+  /* headline slides in from the right, once, on load */
+  @keyframes sc-in{from{opacity:0;transform:translateX(120px);}to{opacity:1;transform:translateX(0);}}
+  @media (prefers-reduced-motion:no-preference){
+    .sc-hero{overflow-x:clip;}
+    .sc-h1 .ln,.sc-hero-foot .sc-sub,.sc-views{animation:sc-in .8s cubic-bezier(.2,.7,.2,1) both;}
+    .sc-h1 .ln:nth-child(2){animation-delay:.1s;}
+    .sc-h1 .ln:nth-child(3){animation-delay:.2s;}
+    .sc-h1 .ln:nth-child(4){animation-delay:.3s;}
+    .sc-hero-foot .sc-sub{animation-delay:.45s;}
+    .sc-views{animation-delay:.55s;}
+  }
   .sc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
   .sc-card-meta b{font-size:17px;line-height:1.3;}
   .sc-card{margin:0;}
@@ -320,7 +336,7 @@
   .sc-svc{display:grid;grid-template-columns:1fr;position:relative;padding:28px 0;border-top:1px solid var(--line);}
   .sc-svc .n{font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--accent);}
   .sc-svc h2{font-size:clamp(56px,11vw,168px);font-weight:800;letter-spacing:-0.05em;line-height:.95;color:var(--text);margin:6px 0 10px;text-align:left;}
-  .sc-svc h2.blue{color:var(--accent);}
+  .sc-svc h2.blue{color:var(--text);}
   .sc-svc p{max-width:520px;color:var(--text-dim);font-size:17px;line-height:1.5;}
   .sc-footer{padding:72px 24px 24px;border-top:1px solid var(--line);background:var(--bg);}
   .sc-foot-top{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-bottom:96px;}
@@ -379,10 +395,11 @@
  .sc-footer .sc-mark img{height:.73em;margin:0;width:.73em;border-radius:.1em}
 }
 .sc-footer .sc-foot-btn.btn{background:#d8f04a;color:#000}
+nav .btn,nav .btn:hover{background:#d8f04a;color:#000}
   /* straight flashing thumbnail, reversed ticker, short bio */
   .sc-h1 .inl-img{transform:translateY(-.04em);}
   @media (min-width:761px){.sc-hero .sc-h1{font-size:min(11.2vw,15vh,170px);}}
-  .sc-track{animation-direction:reverse;}
+  .sc-track{animation-direction:normal;}
   .sc-about h2.sc-name{font-size:clamp(56px,11vw,168px);font-weight:800;letter-spacing:-0.05em;line-height:.95;text-align:left;margin:6px 0 14px;}
   .sc-about p.sc-bio{max-width:520px;color:var(--text-dim);font-size:17px;line-height:1.5;}
 </style>
@@ -397,7 +414,7 @@
       <a href="#services">Services</a>
       <a href="#about">About</a>
     </div>
-    <a class="btn btn-primary" href="#footer">Start a project</a>
+    <a class="btn btn-primary" href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Start a project</a>
   </nav>
 </header>
 
@@ -411,7 +428,8 @@
     </h1>
   </div>
   <div class="sc-hero-foot">
-    <p class="sc-sub">Long-form editing for creators who teach and sell.<br><b>Weekly series and podcasts, edited start to finish.</b></p>
+    <p class="sc-sub" style="margin-bottom:14px">Long-form editing for creators who teach and sell.</p>
+    <p class="sc-views"><strong>1,000,000+ views</strong> on videos we've edited</p>
     <div class="sc-ticker" aria-label="Creators I edit for"><div class="sc-track"><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><a href="https://www.youtube.com/@kedeishabryan" target="_blank" rel="noopener">Kedeisha Bryan</a><i class="dot"></i><a href="https://www.youtube.com/@shawnbuildsai" target="_blank" rel="noopener">Shawn Builds AI</a><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><a href="https://www.youtube.com/@kedeishabryan" target="_blank" rel="noopener">Kedeisha Bryan</a><i class="dot"></i><a href="https://www.youtube.com/@shawnbuildsai" target="_blank" rel="noopener">Shawn Builds AI</a><i class="dot"></i><a href="https://www.youtube.com/@egorhowell" target="_blank" rel="noopener">Egor Howell</a><i class="dot"></i><a href="https://www.youtube.com/@zenvanriel" target="_blank" rel="noopener">Zen van Riel</a><i class="dot"></i><a href="https://www.youtube.com/@kedeishabryan" target="_blank" rel="noopener">Kedeisha Bryan</a><i class="dot"></i><a href="https://www.youtube.com/@shawnbuildsai" target="_blank" rel="noopener">Shawn Builds AI</a><i class="dot"></i></div></div>
   </div>
 </section>
@@ -456,7 +474,7 @@
       <div><span class="sc-lab">Navigation</span><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Work with me</a><a href="https://sidneyscatalogue.com/" target="_blank" rel="noopener" style="white-space:nowrap">Launch films</a></div>
       <div><span class="sc-lab">Socials</span><a href="https://www.linkedin.com/in/davidstephensimpson" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@illectricsheep" target="_blank" rel="noopener">YouTube</a></div>
       <div><span class="sc-lab">Headquarters</span>
-        <svg class="sc-clock" viewBox="0 0 100 100" width="72" height="72" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ECEBE6"/><line id="ck-h" x1="50" y1="50" x2="50" y2="26" stroke="#1A1A18" stroke-width="3.5" stroke-linecap="round"/><line id="ck-m" x1="50" y1="50" x2="50" y2="14" stroke="#1A1A18" stroke-width="2.5" stroke-linecap="round"/><circle cx="50" cy="50" r="3.5" fill="#4A7FB8"/></svg>
+        <svg class="sc-clock" viewBox="0 0 100 100" width="72" height="72" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ECEBE6"/><line id="ck-h" x1="50" y1="50" x2="50" y2="26" stroke="#1A1A18" stroke-width="3.5" stroke-linecap="round"/><line id="ck-m" x1="50" y1="50" x2="50" y2="14" stroke="#1A1A18" stroke-width="2.5" stroke-linecap="round"/><circle cx="50" cy="50" r="3.5" fill="#1A1A18"/></svg>
         <strong>Calgary, Canada</strong><span id="ck-t" class="sc-time"></span>
       </div>
     </div>
