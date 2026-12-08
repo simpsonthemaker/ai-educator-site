@@ -379,6 +379,12 @@
  .sc-footer .sc-mark img{height:.73em;margin:0;width:.73em;border-radius:.1em}
 }
 .sc-footer .sc-foot-btn.btn{background:#d8f04a;color:#000}
+  /* straight flashing thumbnail, reversed ticker, short bio */
+  .sc-h1 .inl-img{transform:translateY(-.04em);}
+  @media (min-width:761px){.sc-hero .sc-h1{font-size:min(11.2vw,15vh,170px);}}
+  .sc-track{animation-direction:reverse;}
+  .sc-about h2.sc-name{font-size:clamp(56px,11vw,168px);font-weight:800;letter-spacing:-0.05em;line-height:.95;text-align:left;margin:6px 0 14px;}
+  .sc-about p.sc-bio{max-width:520px;color:var(--text-dim);font-size:17px;line-height:1.5;}
 </style>
 </head>
 <body id="top">
@@ -399,7 +405,7 @@
   <div class="sc-hero-main wrap">
     <h1 class="sc-h1">
       <span class="ln">We edit</span>
-      <span class="ln">videos <span class="inl-img"><img src="work-cqDQV5g7zHo.jpg" width="320" height="180" alt=""></span></span>
+      <span class="ln">videos <span class="inl-img"><img id="flash" src="work-cqDQV5g7zHo.jpg" width="320" height="180" alt=""></span></span>
       <span class="ln">people watch</span>
       <span class="ln">to the end</span>
     </h1>
@@ -433,13 +439,8 @@
 <section id="about" class="sc-about">
   <div class="wrap">
     <div class="sc-work-head"><span>About</span></div>
-    <div class="sc-about-grid">
-      <h2>David Simpson</h2>
-      <div class="sc-about-body">
-        <p>David Simpson is a filmmaker and editor who holds a Master of Arts in Film Directing from the Edinburgh College of Art in Scotland.</p>
-        <p>He worked in visual effects production on <i>Blade Runner 2049</i> and <i>Maleficent: Mistress of Evil</i>, and taught film at university level in Japan.</p>
-      </div>
-    </div>
+    <h2 class="sc-name">David Simpson</h2>
+    <p class="sc-bio">Filmmaker and editor with a Master of Arts in Film Directing from Edinburgh College of Art. Visual effects production on <i>Blade Runner 2049</i> and <i>Maleficent: Mistress of Evil</i>, and university film teaching in Japan.</p>
   </div>
 </section>
 
@@ -453,7 +454,7 @@
     </div>
     <div class="sc-foot-cols">
       <div><span class="sc-lab">Navigation</span><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="https://calendly.com/sidneyscatalogue/group" target="_blank" rel="noopener">Work with me</a><a href="https://sidneyscatalogue.com/" target="_blank" rel="noopener" style="white-space:nowrap">Launch films</a></div>
-      <div><span class="sc-lab">Socials</span><a href="https://www.linkedin.com/in/davidstephensimpson" target="_blank" rel="noopener">LinkedIn</a></div>
+      <div><span class="sc-lab">Socials</span><a href="https://www.linkedin.com/in/davidstephensimpson" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@illectricsheep" target="_blank" rel="noopener">YouTube</a></div>
       <div><span class="sc-lab">Headquarters</span>
         <svg class="sc-clock" viewBox="0 0 100 100" width="72" height="72" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ECEBE6"/><line id="ck-h" x1="50" y1="50" x2="50" y2="26" stroke="#1A1A18" stroke-width="3.5" stroke-linecap="round"/><line id="ck-m" x1="50" y1="50" x2="50" y2="14" stroke="#1A1A18" stroke-width="2.5" stroke-linecap="round"/><circle cx="50" cy="50" r="3.5" fill="#4A7FB8"/></svg>
         <strong>Calgary, Canada</strong><span id="ck-t" class="sc-time"></span>
@@ -467,5 +468,6 @@
 (function(){var tz="America/Edmonton";function tick(){var d=new Date();var p=new Intl.DateTimeFormat("en-CA",{timeZone:tz,hour:"numeric",minute:"numeric",second:"numeric",hour12:false}).formatToParts(d);var g=function(k){return +p.find(function(x){return x.type===k}).value%(k==="hour"?24:60)};var h=g("hour")%12,m=g("minute"),s=g("second");document.getElementById("ck-h").setAttribute("transform","rotate("+((h+m/60)*30)+" 50 50)");document.getElementById("ck-m").setAttribute("transform","rotate("+(m*6)+" 50 50)");document.getElementById("ck-t").textContent=new Intl.DateTimeFormat("en-CA",{timeZone:tz,hour:"2-digit",minute:"2-digit",weekday:"long",month:"short",day:"numeric",timeZoneName:"short"}).format(d)}tick();setInterval(tick,15000)})();
 </script>
 
+<script>(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var s=["work-cqDQV5g7zHo.jpg","work-Fhb2gpw0oXA.jpg","work-AsfeB3B26no.jpg","work-bsHGBQTJju4.jpg"],i=0,e=document.getElementById("flash");s.forEach(function(x){new Image().src=x});setInterval(function(){i=(i+1)%s.length;e.src=s[i]},700)})();</script>
 </body>
 </html>
